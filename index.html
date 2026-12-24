@@ -1,57 +1,251 @@
+
 <!DOCTYPE html>
-<html lang="uk" data-owner="Тимошенко Вячеслав Вікторович">
+<html lang="uk">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Лабораторна робота №1 — налаштування середовища веброзробки." />
-  <title>Lab1 — Тимошенко Вячеслав, група ІН-42/2</title>
-  <link rel="stylesheet" href="./styles/style.css" />
-  <script defer src="./scripts/main.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Особиста сторінка та афіша цікавих подій у місті Суми.">
+    <meta name="author" content="Тимошенко Вячеслав Вікторович">
+    <title>Афіша подій | Особиста сторінка</title>
 </head>
+
 <body>
-  <header class="site-header">
-    <h1>🦊 Тимошенко Вячеслав Вікторович — група ІН-42/2</h1>
-    <p class="subtitle">Лабораторна робота №1 — Налаштування середовища розробки: VS Code, Live Server, DevTools</p>
-  </header>
+    <header id="home" class="site-header">
+        <h1>Афіша подій</h1>
+        <p>Особиста сторінка та каталог цікавих заходів</p>
 
-  <main>
-    <section class="card profile" id="profile">
-      <div class="avatar">
-        <img src="./assets/img/avatar.png" width="220" height="220"
-             alt="Аватар із ініціалами ТВ — Тимошенко Вячеслав Вікторович" />
-      </div>
-      <div class="info">
-        <h2>Про мене</h2>
-        <ul>
-          <li><strong>ПІБ:</strong> Тимошенко Вячеслав Вікторович</li>
-          <li><strong>Група:</strong> ІН-42/2</li>
-          <li><strong>Мій унікальний колір-акцент:</strong> <span class="accent-preview">#7C4DFF</span></li>
-          <li><strong>Улюблений інструмент розробника:</strong> DevTools</li>
-          <li><strong>Fun fact:</strong> Мені цікаво досліджувати, як HTML, CSS і JavaScript разом створюють інтерактивні вебсторінки.</li>
-        </ul>
-      </div>
-    </section>
+        <nav class="site-navigation" aria-label="Головна навігація">
+            <ul>
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#events">Афіша подій</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <section class="card about" id="about">
-      <h2>Мій перший компонент UI</h2>
-      <p>Цей компонент стилізовано індивідуальним кольором-акцентом. Нижче відображається унікальний ідентифікатор сторінки, який генерується у <code>main.js</code> під час завантаження.</p>
-      <div class="badge" id="pageIdBadge" title="Згенерований ID сторінки">Очікування генерації ID…</div>
-    </section>
+    <main class="main-content">
+        <article id="about" class="about">
+            <h2>Про мене</h2>
 
-    <section class="card checklist" id="checklist">
-      <h2>Чекліст для перевірки</h2>
-      <ol>
-        <li>Документ має індивідуальний title із ПІБ і групою.</li>
-        <li>Задано персональний колір-акцент у CSS-змінній <code>--accent</code>.</li>
-        <li>Виводиться унікальний ідентифікатор сторінки.</li>
-        <li>На сторінці є аватар із ініціалами.</li>
-        <li>У консолі браузера є персональне привітання.</li>
-      </ol>
-    </section>
-  </main>
+            <figure class="profile-figure">
+                <img
+                    src="https://placehold.co/300x300"
+                    alt="Зображення для особистої сторінки"
+                    title="Особисте зображення"
+                    width="300"
+                    height="300"
+                    fetchpriority="high">
+                <figcaption>Особиста сторінка автора</figcaption>
+            </figure>
 
-  <footer class="site-footer">
-    <small>&copy; <span id="currentYear"></span> — ЛР1, Клієнтські технології вебпрограмування.</small>
-  </footer>
+            <p>
+                Мене звати Тимошенко Вячеслав Вікторович.
+                Я студент Сумського державного університету,
+                навчаюся у групі ІН-42/2.
+            </p>
+
+            <p>
+                Мені цікаві інформаційні технології, програмування,
+                сучасні цифрові розробки та культурні заходи.
+            </p>
+        </article>
+
+        <section id="events" class="events" aria-labelledby="events-heading">
+            <h2 id="events-heading">Афіша майбутніх подій</h2>
+
+            <p>
+                У цьому розділі представлені приклади культурних,
+                освітніх та розважальних заходів у місті Суми.
+            </p>
+
+            <ul class="event-list">
+
+                <li>
+                    <article class="event-card">
+                        <h3>Концерт сучасної музики</h3>
+
+                        <img
+                            class="event-image"
+                            src="https://placehold.co/400x250"
+                            srcset="https://placehold.co/400x250 400w,
+                                    https://placehold.co/800x500 800w"
+                            sizes="(max-width: 600px) 100vw, 400px"
+                            alt="Афіша концерту сучасної музики"
+                            title="Концерт сучасної музики"
+                            width="400"
+                            height="250"
+                            loading="lazy">
+
+                        <p><strong>Категорія:</strong> Музика</p>
+                        <p><strong>Дата:</strong>
+                            <time datetime="2027-01-15">15 січня 2027 року</time>
+                        </p>
+                        <p><strong>Вартість квитка:</strong>
+                            <data value="500">500 грн</data>
+                        </p>
+                        <p><strong>Місце:</strong> Міський концертний зал, Суми</p>
+                        <p>Музичний вечір із виступами сучасних виконавців.</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="event-card">
+                        <h3>Лекція про штучний інтелект</h3>
+
+                        <img
+                            class="event-image"
+                            src="https://placehold.co/400x250"
+                            srcset="https://placehold.co/400x250 400w,
+                                    https://placehold.co/800x500 800w"
+                            sizes="(max-width: 600px) 100vw, 400px"
+                            alt="Афіша лекції про штучний інтелект"
+                            title="Лекція про штучний інтелект"
+                            width="400"
+                            height="250"
+                            loading="lazy">
+
+                        <p><strong>Категорія:</strong> Освіта</p>
+                        <p><strong>Дата:</strong>
+                            <time datetime="2027-02-05">5 лютого 2027 року</time>
+                        </p>
+                        <p><strong>Вартість квитка:</strong>
+                            <data value="200">200 грн</data>
+                        </p>
+                        <p><strong>Місце:</strong> Конференц-зала університету, Суми</p>
+                        <p>Ознайомлення з можливостями та перспективами штучного інтелекту.</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="event-card">
+                        <h3>Художня виставка</h3>
+
+                        <img
+                            class="event-image"
+                            src="https://placehold.co/400x250"
+                            srcset="https://placehold.co/400x250 400w,
+                                    https://placehold.co/800x500 800w"
+                            sizes="(max-width: 600px) 100vw, 400px"
+                            alt="Афіша художньої виставки"
+                            title="Художня виставка"
+                            width="400"
+                            height="250"
+                            loading="lazy">
+
+                        <p><strong>Категорія:</strong> Мистецтво</p>
+                        <p><strong>Дата:</strong>
+                            <time datetime="2027-02-20">20 лютого 2027 року</time>
+                        </p>
+                        <p><strong>Вартість квитка:</strong>
+                            <data value="150">150 грн</data>
+                        </p>
+                        <p><strong>Місце:</strong> Художня галерея, Суми</p>
+                        <p>Виставка творчих робіт сучасних українських художників.</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="event-card">
+                        <h3>Фестиваль настільних ігор</h3>
+
+                        <img
+                            class="event-image"
+                            src="https://placehold.co/400x250"
+                            srcset="https://placehold.co/400x250 400w,
+                                    https://placehold.co/800x500 800w"
+                            sizes="(max-width: 600px) 100vw, 400px"
+                            alt="Афіша фестивалю настільних ігор"
+                            title="Фестиваль настільних ігор"
+                            width="400"
+                            height="250"
+                            loading="lazy">
+
+                        <p><strong>Категорія:</strong> Розваги</p>
+                        <p><strong>Дата:</strong>
+                            <time datetime="2027-03-10">10 березня 2027 року</time>
+                        </p>
+                        <p><strong>Вартість квитка:</strong>
+                            <data value="250">250 грн</data>
+                        </p>
+                        <p><strong>Місце:</strong> Молодіжний центр, Суми</p>
+                        <p>Знайомство з настільними іграми та спілкування з учасниками.</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="event-card">
+                        <h3>Показ українського кіно</h3>
+
+                        <img
+                            class="event-image"
+                            src="https://placehold.co/400x250"
+                            srcset="https://placehold.co/400x250 400w,
+                                    https://placehold.co/800x500 800w"
+                            sizes="(max-width: 600px) 100vw, 400px"
+                            alt="Афіша показу українського кіно"
+                            title="Показ українського кіно"
+                            width="400"
+                            height="250"
+                            loading="lazy">
+
+                        <p><strong>Категорія:</strong> Кіно</p>
+                        <p><strong>Дата:</strong>
+                            <time datetime="2027-03-25">25 березня 2027 року</time>
+                        </p>
+                        <p><strong>Вартість квитка:</strong>
+                            <data value="180">180 грн</data>
+                        </p>
+                        <p><strong>Місце:</strong> Міський кінотеатр, Суми</p>
+                        <p>Перегляд українського фільму та обговорення після сеансу.</p>
+                    </article>
+                </li>
+
+                <li>
+                    <article class="event-card">
+                        <h3>Студентський освітній форум</h3>
+
+                        <img
+                            class="event-image"
+                            src="https://placehold.co/400x250"
+                            srcset="https://placehold.co/400x250 400w,
+                                    https://placehold.co/800x500 800w"
+                            sizes="(max-width: 600px) 100vw, 400px"
+                            alt="Афіша студентського освітнього форуму"
+                            title="Студентський освітній форум"
+                            width="400"
+                            height="250"
+                            loading="lazy">
+
+                        <p><strong>Категорія:</strong> Освіта</p>
+                        <p><strong>Дата:</strong>
+                            <time datetime="2027-04-12">12 квітня 2027 року</time>
+                        </p>
+                        <p><strong>Вартість квитка:</strong>
+                            <data value="300">300 грн</data>
+                        </p>
+                        <p><strong>Місце:</strong> Сумський державний університет</p>
+                        <p>Зустріч студентів для обміну досвідом та обговорення освітніх ідей.</p>
+                    </article>
+                </li>
+
+            </ul>
+        </section>
+
+        <aside class="additional-information">
+            <h2>Корисна інформація</h2>
+            <p>
+                Перед відвідуванням заходу рекомендується уточнити
+                дату, час проведення та наявність квитків.
+            </p>
+        </aside>
+    </main>
+
+    <footer id="contacts" class="site-footer">
+        <h2>Контактна інформація</h2>
+        <p>Автор: Тимошенко Вячеслав Вікторович</p>
+        <p>Група: ІН-42/2</p>
+        <p>Навчальний заклад: Сумський державний університет</p>
+        <p>2026–2027</p>
+    </footer>
 </body>
 </html>
