@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk" data-owner="Тимошенко Вячеслав Вікторович">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Лабораторна робота №1 — налаштування середовища веброзробки." />
+  <title>Lab1 — Тимошенко Вячеслав, група ІН-42/2</title>
+  <link rel="stylesheet" href="./styles/style.css" />
+  <script defer src="./scripts/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>🦊 Тимошенко Вячеслав Вікторович — група ІН-42/2</h1>
+    <p class="subtitle">Лабораторна робота №1 — Налаштування середовища розробки: VS Code, Live Server, DevTools</p>
+  </header>
+
+  <main>
+    <section class="card profile" id="profile">
+      <div class="avatar">
+        <img src="./assets/img/avatar.png" width="220" height="220"
+             alt="Аватар із ініціалами ТВ — Тимошенко Вячеслав Вікторович" />
+      </div>
+      <div class="info">
+        <h2>Про мене</h2>
+        <ul>
+          <li><strong>ПІБ:</strong> Тимошенко Вячеслав Вікторович</li>
+          <li><strong>Група:</strong> ІН-42/2</li>
+          <li><strong>Мій унікальний колір-акцент:</strong> <span class="accent-preview">#7C4DFF</span></li>
+          <li><strong>Улюблений інструмент розробника:</strong> DevTools</li>
+          <li><strong>Fun fact:</strong> Мені цікаво досліджувати, як HTML, CSS і JavaScript разом створюють інтерактивні вебсторінки.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card about" id="about">
+      <h2>Мій перший компонент UI</h2>
+      <p>Цей компонент стилізовано індивідуальним кольором-акцентом. Нижче відображається унікальний ідентифікатор сторінки, який генерується у <code>main.js</code> під час завантаження.</p>
+      <div class="badge" id="pageIdBadge" title="Згенерований ID сторінки">Очікування генерації ID…</div>
+    </section>
+
+    <section class="card checklist" id="checklist">
+      <h2>Чекліст для перевірки</h2>
+      <ol>
+        <li>Документ має індивідуальний title із ПІБ і групою.</li>
+        <li>Задано персональний колір-акцент у CSS-змінній <code>--accent</code>.</li>
+        <li>Виводиться унікальний ідентифікатор сторінки.</li>
+        <li>На сторінці є аватар із ініціалами.</li>
+        <li>У консолі браузера є персональне привітання.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="currentYear"></span> — ЛР1, Клієнтські технології вебпрограмування.</small>
+  </footer>
+</body>
+</html>
