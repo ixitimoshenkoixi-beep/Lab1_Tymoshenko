@@ -22,3 +22,10 @@
 ## Публікація
 Після налаштування GitHub Pages вставити фактичне посилання на сайт нижче:
 `TODO: https://<username>.github.io/<repository>/`
+
+## Публікація
+
+Сайт опубліковано за допомогою GitHub Pages.
+
+Посилання:
+https://ixitimoshenkoixi-beep.github.io/Lab1_Tymoshenko/
